@@ -24,21 +24,21 @@ class Tritium < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/we-be/tritium/releases/download/v0.18.13/tritium-v0.18.13-darwin-arm64.tar.gz"
-      sha256 "fb9d9e1c8c169b21542638f054cd018bc12b7eac4d994c99e72f898d25b1f900"
+      url "https://github.com/we-be/tritium/releases/download/v0.18.14/tritium-v0.18.14-darwin-arm64.tar.gz"
+      sha256 "f9c3704e4640d47b2af7861237877cbdf739eb2f7dd581fcd1ec0b1ad4913e70"
     else
-      url "https://github.com/we-be/tritium/releases/download/v0.18.13/tritium-v0.18.13-darwin-amd64.tar.gz"
-      sha256 "161c43588dcf5d4b238bbbd9626e8fa2f2efb44d0e23601bfdcede164883dc52"
+      url "https://github.com/we-be/tritium/releases/download/v0.18.14/tritium-v0.18.14-darwin-amd64.tar.gz"
+      sha256 "68dfd7c6d48c8c94394079e8268afa093d2b742ac8011e5de9413f4e8415b8b3"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/we-be/tritium/releases/download/v0.18.13/tritium-v0.18.13-linux-arm64.tar.gz"
-      sha256 "f39bf7ce0148021d5d4af5cec83bb43eaee0d9f90703b10e36721b9c0d1cdf89"
+      url "https://github.com/we-be/tritium/releases/download/v0.18.14/tritium-v0.18.14-linux-arm64.tar.gz"
+      sha256 "077fa1975d807a67779c9a6252e7849d8ddb400c5dd8c238f70ab774196c1ca8"
     else
-      url "https://github.com/we-be/tritium/releases/download/v0.18.13/tritium-v0.18.13-linux-amd64.tar.gz"
-      sha256 "2e2fce19ed6cac3935c8e6314280e2e573d1d1c3ccc35f2e74ef72a92362f438"
+      url "https://github.com/we-be/tritium/releases/download/v0.18.14/tritium-v0.18.14-linux-amd64.tar.gz"
+      sha256 "2cc59782fd94285398e554e87bd33c68a9c0f40505a30b9eac0035d3458a163c"
     end
   end
 
